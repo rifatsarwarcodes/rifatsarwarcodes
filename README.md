@@ -8,7 +8,7 @@ I take my work seriously, but not myself.
 
 ## What I do for a living
 
-- **Senior Software Engineer at Star Technologies.** I lead a team of 10 and turn what clients need into working systems.
+- **Senior Software Engineer at Star Innovative Technologies Ltd.** I lead a team of 10 and turn what clients need into working systems.
 - **[GenieA](https://play.google.com/store/apps/details?id=com.startechnologies.genie_a&hl=en)**, a public-safety app built with Sylhet Metropolitan Police: main author of the original backend, then lead contributor to its SOS and duty services. 10K+ downloads on Google Play. If no officer takes an SOS, the caller's emergency contacts are alerted.
 - **StarWatch**: puts ArduPilot and DJI drones on one live dashboard, with a Go gateway, a React dashboard and AI detection on visible and thermal video.
 
